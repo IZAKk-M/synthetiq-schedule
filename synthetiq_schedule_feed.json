@@ -1,0 +1,146 @@
+{
+  "title": "Upcoming Movies & TV Shows — Worldwide",
+  "description": "Upcoming movie and television release dates. Release dates and streaming availability vary by territory and may change.",
+  "events": [
+    {
+      "title": "The Hunting Wives — Season 2",
+      "description": "Tv Show. Announced series release; availability may vary by country.",
+      "start": {
+        "dateTime": "2026-11-26T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-11-26T23:59:59Z"
+      }
+    },
+    {
+      "title": "Bad Monkey — Season 2",
+      "description": "Tv Show. Announced series release; availability may vary by country.",
+      "start": {
+        "dateTime": "2026-12-01T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-01T23:59:59Z"
+      }
+    },
+    {
+      "title": "Trinity — Season 1",
+      "description": "Tv Show. Announced series release; availability may vary by country.",
+      "start": {
+        "dateTime": "2026-12-01T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-01T23:59:59Z"
+      }
+    },
+    {
+      "title": "Pride and Prejudice — Season 1",
+      "description": "Tv Show. Announced series release; availability may vary by country.",
+      "start": {
+        "dateTime": "2026-12-03T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-03T23:59:59Z"
+      }
+    },
+    {
+      "title": "Violent Night 2",
+      "description": "Movie. Announced theatrical release; territory dates may vary.",
+      "start": {
+        "dateTime": "2026-12-04T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-04T23:59:59Z"
+      }
+    },
+    {
+      "title": "Behemoth!",
+      "description": "Movie. Announced theatrical release; territory dates may vary.",
+      "start": {
+        "dateTime": "2026-12-04T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-04T23:59:59Z"
+      }
+    },
+    {
+      "title": "Zero A.D.: The Birth of Christ",
+      "description": "Movie. Announced theatrical release; territory dates may vary.",
+      "start": {
+        "dateTime": "2026-12-11T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-11T23:59:59Z"
+      }
+    },
+    {
+      "title": "Ted: The Animated Series",
+      "description": "Tv Show. Announced series release; availability may vary by country.",
+      "start": {
+        "dateTime": "2026-12-17T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-17T23:59:59Z"
+      }
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "description": "Movie. Announced theatrical release; territory dates may vary.",
+      "start": {
+        "dateTime": "2026-12-18T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-18T23:59:59Z"
+      }
+    },
+    {
+      "title": "Dune: Part Three",
+      "description": "Movie. Announced theatrical release; territory dates may vary.",
+      "start": {
+        "dateTime": "2026-12-18T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-18T23:59:59Z"
+      }
+    },
+    {
+      "title": "Frisco King",
+      "description": "Tv Show. Announced series release; availability may vary by country.",
+      "start": {
+        "dateTime": "2026-12-18T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-18T23:59:59Z"
+      }
+    },
+    {
+      "title": "The Angry Birds Movie 3",
+      "description": "Movie. Announced theatrical release; territory dates may vary.",
+      "start": {
+        "dateTime": "2026-12-23T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-23T23:59:59Z"
+      }
+    },
+    {
+      "title": "Jumanji: Open World",
+      "description": "Movie. Announced theatrical release; territory dates may vary.",
+      "start": {
+        "dateTime": "2026-12-25T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-25T23:59:59Z"
+      }
+    },
+    {
+      "title": "Harry Potter",
+      "description": "Tv Show. Announced series release; availability may vary by country.",
+      "start": {
+        "dateTime": "2026-12-25T00:00:00Z"
+      },
+      "end": {
+        "dateTime": "2026-12-25T23:59:59Z"
+      }
+    }
+  ]
+}
